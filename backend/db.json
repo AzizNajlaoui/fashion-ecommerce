@@ -1,0 +1,805 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "category": "coats",
+      "gender": "womens",
+      "images": [
+        "https://i.etsystatic.com/11387641/r/il/01cf10/3284639400/il_1588xN.3284639400_j87x.jpg",
+        "https://i.etsystatic.com/11387641/r/il/41aea3/3284639444/il_1588xN.3284639444_mb2p.jpg",
+        "https://i.etsystatic.com/11387641/r/il/29fd10/3284639314/il_1588xN.3284639314_am1p.jpg"
+      ],
+      "price": "220.5",
+      "quantity": "20",
+      "name": "women long cozy coat",
+      "description": "This long cozy coat is perfect for the winter season. Made with high-quality materials, it provides warmth and style. Available in various sizes.",
+      "rating": "4.5",
+      "reviews": [
+        {
+          "user": "Aya",
+          "comment": "Absolutely love this coat! It's so warm and stylish.",
+          "rating": "5"
+        },
+        {
+          "user": "Lina",
+          "comment": "Great quality, but a bit pricey.",
+          "rating": "4.6"
+        }
+      ],
+      "materials": {
+        "description": "Flowing from Grecian folds to glittering silks, the evening gown has graced centuries in luxury.",
+        "image": "https://i.etsystatic.com/11387641/r/il/6559ea/3284629444/il_1588xN.3284629444_m6ql.jpg"
+      },
+      "sizes": [
+        {
+          "size": "S",
+          "available": true
+        },
+        {
+          "size": "M",
+          "available": true
+        },
+        {
+          "size": "L",
+          "available": true
+        },
+        {
+          "size": "Xl",
+          "available": true
+        }
+      ],
+      "colors": [
+        {
+          "color": "black",
+          "available": true
+        },
+        {
+          "color": "white",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "gender": "womens",
+      "category": "coats",
+      "images": [
+        "https://i.etsystatic.com/11387641/r/il/ea8257/3337214488/il_1588xN.3337214488_77js.jpg",
+        "https://i.etsystatic.com/11387641/r/il/36eaf2/3337214502/il_1588xN.3337214502_ko0l.jpg",
+        "https://i.etsystatic.com/11387641/r/il/0ef7d4/3337214494/il_1588xN.3337214494_o1av.jpg"
+      ],
+      "price": "241.5",
+      "quantity": "10",
+      "name": "navy long coat",
+      "description": "This long cozy coat is perfect for the winter season. Made with high-quality materials, it provides warmth and style. Available in various sizes.",
+      "rating": "4.5",
+      "reviews": [
+        {
+          "user": "sara",
+          "comment": "best coat ever! Warm and stylish.",
+          "rating": "4"
+        },
+        {
+          "user": "kate",
+          "comment": "amazing quality, fits perfectly.",
+          "rating": "3.8"
+        }
+      ],
+      "materials": {
+        "description": "Flowing from Grecian folds to glittering silks, the evening gown has graced centuries in luxury.",
+        "image": "https://i.etsystatic.com/11387641/r/il/d4cf7d/3337215714/il_1588xN.3337215714_q238.jpg"
+      },
+      "sizes": [
+        {
+          "size": "S",
+          "available": true
+        },
+        {
+          "size": "M",
+          "available": true
+        },
+        {
+          "size": "L",
+          "available": true
+        },
+        {
+          "size": "Xl",
+          "available": true
+        }
+      ],
+      "colors": [
+        {
+          "color": "green",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "gender": "womens",
+      "category": "coats",
+      "images": [
+        "https://i.etsystatic.com/11387641/r/il/45fb08/3546320312/il_1588xN.3546320312_q976.jpg",
+        "https://i.etsystatic.com/11387641/r/il/b09207/3546320310/il_1588xN.3546320310_qrtn.jpg",
+        "https://i.etsystatic.com/11387641/r/il/bc01eb/3593957325/il_1588xN.3593957325_s6nl.jpg"
+      ],
+      "price": "2320.05",
+      "quantity": "15",
+      "name": "wool winter coat",
+      "description": "stuning wool winter coat, perfect for cold weather. Made with high-quality wool",
+      "rating": "4.9",
+      "reviews": [
+        {
+          "user": "lisa",
+          "comment": "best coat ever! Warm and stylish.",
+          "rating": "4"
+        },
+        {
+          "user": "mary",
+          "comment": "amazing quality, fits perfectly.",
+          "rating": "3.8"
+        }
+      ],
+      "materials": {
+        "description": "Red wool material, soft and warm, ideal for winter coats. Durable and comfortable for everyday wear.",
+        "image": "https://fabrics4fashion.com/cdn/shop/products/2313-Q202210170T_5767c09f-536f-4a6c-9d32-63d7eacfa4da.jpg"
+      },
+      "sizes": [
+        {
+          "size": "S",
+          "available": true
+        },
+        {
+          "size": "M",
+          "available": true
+        },
+        {
+          "size": "L",
+          "available": true
+        },
+        {
+          "size": "Xl",
+          "available": true
+        }
+      ],
+      "colors": [
+        {
+          "color": "red",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "gender": "womens",
+      "category": "bags",
+      "images": [
+        "https://i.etsystatic.com/59231770/r/il/a7ba9a/7000083390/il_1588xN.7000083390_dqrx.jpg",
+        "https://i.etsystatic.com/59231770/r/il/1a6a93/7000083836/il_1588xN.7000083836_o9cr.jpg",
+        "https://i.etsystatic.com/59231770/r/il/1a6a93/7000083836/il_1588xN.7000083836_o9cr.jpg"
+      ],
+      "price": "2320.05",
+      "quantity": "15",
+      "name": "Women's Retro Shoulder Bag",
+      "description": "Women's Retro Shoulder Bag Solid Color PU Leather Clutch and Underarm Purse",
+      "rating": "4.9",
+      "reviews": [
+        {
+          "user": "lisa",
+          "comment": "best coat ever! Warm and stylish.",
+          "rating": "4"
+        },
+        {
+          "user": "mary",
+          "comment": "amazing quality, fits perfectly.",
+          "rating": "3.8"
+        }
+      ],
+      "materials": {
+        "description": "Red wool material, soft and warm, ideal for winter coats. Durable and comfortable for everyday wear.",
+        "image": ""
+      },
+      "sizes": [],
+      "colors": [
+        {
+          "color": "red",
+          "available": true
+        },
+        {
+          "color": "green",
+          "available": true
+        },
+        {
+          "color": "blue",
+          "available": true
+        },
+        {
+          "color": "pink",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "gender": "womens",
+      "category": "bags",
+      "images": [
+        "https://i.etsystatic.com/60860782/r/il/b2dd4f/7063926771/il_1588xN.7063926771_4f6c.jpg",
+        "https://i.etsystatic.com/60860782/r/il/c7deb3/7015948362/il_1588xN.7015948362_ndli.jpg",
+        "https://i.etsystatic.com/60860782/r/il/56b11b/7063939517/il_1588xN.7063939517_t3jj.jpg"
+      ],
+      "price": "61.02",
+      "quantity": "15",
+      "name": "Women's Retro Shoulder Bag",
+      "description": "Women's Retro Shoulder Bag Solid Color PU Leather Clutch and Underarm Purse",
+      "rating": "4.9",
+      "reviews": [
+        {
+          "user": "lisa",
+          "comment": "best coat ever! Warm and stylish.",
+          "rating": "4"
+        },
+        {
+          "user": "mary",
+          "comment": "amazing quality, fits perfectly.",
+          "rating": "3.8"
+        }
+      ],
+      "materials": {
+        "description": "Red wool material, soft and warm, ideal for winter coats. Durable and comfortable for everyday wear.",
+        "image": ""
+      },
+      "sizes": [],
+      "colors": [
+        {
+          "color": "red",
+          "available": true
+        },
+        {
+          "color": "white",
+          "available": true
+        },
+        {
+          "color": "blue",
+          "available": true
+        },
+        {
+          "color": "pink",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "gender": "womens",
+      "category": "bags",
+      "images": [
+        "https://i.etsystatic.com/55647494/r/il/0801a7/7014843002/il_1588xN.7014843002_et3c.jpg",
+        "https://i.etsystatic.com/55647494/r/il/47ef65/7062817897/il_1588xN.7062817897_67s1.jpg",
+        "https://i.etsystatic.com/55647494/r/il/109fb8/7014843066/il_1588xN.7014843066_sjgm.jpg"
+      ],
+      "price": "98.75",
+      "quantity": "25",
+      "name": "Elegant Leather Tote",
+      "description": "Premium quality leather tote perfect for daily use. Durable and stylish with a classic design.",
+      "rating": "4.7",
+      "reviews": [
+        {
+          "user": "Nora",
+          "comment": "The leather feels amazing. Looks even better in person.",
+          "rating": "4.9"
+        },
+        {
+          "user": "Emma",
+          "comment": "Spacious and elegant. Love the quality.",
+          "rating": "4.5"
+        }
+      ],
+      "materials": {
+        "description": "Crafted from 100% genuine cowhide leather. Soft texture with durable stitching for long-term use.",
+        "image": ""
+      },
+      "sizes": [],
+      "colors": [
+        {
+          "color": "brown",
+          "available": true
+        },
+        {
+          "color": "black",
+          "available": true
+        }
+      ]
+    },
+
+    {
+      "id": "7",
+      "gender": "womens",
+      "category": "hats",
+      "images": [
+        "https://i.etsystatic.com/19103335/r/il/8a3870/7021722657/il_1588xN.7021722657_pays.jpg",
+        "https://i.etsystatic.com/19103335/r/il/c76aed/6973566394/il_1588xN.6973566394_7v8k.jpg",
+        "https://i.etsystatic.com/19103335/r/il/4af5f2/7021549175/il_1588xN.7021549175_50pa.jpg"
+      ],
+      "price": "45.00",
+      "quantity": "30",
+      "name": "Wool Beret Hat",
+      "description": "Classic Parisian wool beret, perfect for fall and winter seasons.",
+      "rating": "4.8",
+      "reviews": [
+        {
+          "user": "Alice",
+          "comment": "Stylish and warm, love it!",
+          "rating": "5"
+        }
+      ],
+      "materials": {
+        "description": "Made from high-quality wool, soft and breathable.",
+        "image": ""
+      },
+      "sizes": [
+        {
+          "size": "One Size",
+          "available": true
+        }
+      ],
+      "colors": [
+        {
+          "color": "black",
+          "available": true
+        },
+        {
+          "color": "red",
+          "available": true
+        }
+      ]
+    },
+
+    {
+      "id": "8",
+      "gender": "womens",
+      "category": "hats",
+      "images": [
+        "https://i.etsystatic.com/55544983/r/il/0debf0/6877425516/il_1588xN.6877425516_97by.jpg",
+        "https://i.etsystatic.com/55544983/r/il/b2ddf1/6925406023/il_1588xN.6925406023_e12r.jpg",
+        "https://i.etsystatic.com/55544983/r/il/8fa5c6/6925406585/il_1588xN.6925406585_1s79.jpg"
+      ],
+      "price": "39.90",
+      "quantity": "18",
+      "name": "Bucket Hat",
+      "description": "Trendy cotton bucket hat for sun protection and streetwear style.",
+      "rating": "4.3",
+      "reviews": [
+        {
+          "user": "Sara",
+          "comment": "Perfect for sunny days and looks cool.",
+          "rating": "4.5"
+        }
+      ],
+      "materials": {
+        "description": "Soft cotton material, lightweight and foldable.",
+        "image": ""
+      },
+      "sizes": [
+        {
+          "size": "S",
+          "available": true
+        },
+        {
+          "size": "M",
+          "available": true
+        }
+      ],
+      "colors": [
+        {
+          "color": "beige",
+          "available": true
+        },
+        {
+          "color": "blue",
+          "available": true
+        }
+      ]
+    },
+
+    {
+      "id": "9",
+      "gender": "womens",
+      "category": "hats",
+      "images": [
+        "https://i.etsystatic.com/59069903/r/il/2d12ef/7019081715/il_1588xN.7019081715_82t2.jpg",
+        "https://i.etsystatic.com/59069903/r/il/c62b65/6971103930/il_1588xN.6971103930_12tz.jpg",
+        "https://i.etsystatic.com/59069903/r/il/9c451e/6971103950/il_1588xN.6971103950_6k2f.jpg"
+      ],
+      "price": "65.00",
+      "quantity": "12",
+      "name": "Wide Brim Fedora",
+      "description": "Elegant wide brim fedora hat, great for fashion and sun protection.",
+      "rating": "4.6",
+      "reviews": [
+        {
+          "user": "Jenna",
+          "comment": "Stylish and blocks the sun well. Love the shape.",
+          "rating": "4.6"
+        }
+      ],
+      "materials": {
+        "description": "Felt fabric with stiff brim and leather strap accent.",
+        "image": ""
+      },
+      "sizes": [
+        {
+          "size": "M",
+          "available": true
+        },
+        {
+          "size": "L",
+          "available": true
+        }
+      ],
+      "colors": [
+        {
+          "color": "camel",
+          "available": true
+        },
+        {
+          "color": "black",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "gender": "mens",
+      "category": "costumes",
+      "images": [
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_24_3_LOOK_116_E02?$lookDefault_GH-GHC$&crop=0,0,3000,2000&wid=1024&hei=1107&scale=0.5535&bfc=on&qlt=85",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_24_3_LOOK_116_E03?$lookDefault_GH-GHC$&crop=568,0,1864,2000&wid=1024&hei=1107&scale=0.5535&bfc=on&qlt=85",
+        "https://assets.christiandior.com/is/image/diorprod/LOOK_H_24_3_LOOK_116_E01?$lookDefault_GH-GHC$&crop=569,0,1863,2000&wid=1024&hei=1107&scale=0.5535&bfc=on&qlt=85"
+      ],
+      "price": "320.00",
+      "quantity": "10",
+      "name": "Classic Tuxedo",
+      "description": "Elegant black tuxedo suitable for formal occasions and weddings.",
+      "rating": "4.8",
+      "reviews": [
+        {
+          "user": "Adam",
+          "comment": "Perfect fit and very classy!",
+          "rating": "4.9"
+        }
+      ],
+      "materials": {
+        "description": "Premium wool blend with satin lapels for a luxurious feel.",
+        "image": ""
+      },
+      "sizes": [
+        { "size": "M", "available": true },
+        { "size": "L", "available": true },
+        { "size": "XL", "available": true }
+      ],
+      "colors": [
+        { "color": "black", "available": true },
+        { "color": "navy", "available": true }
+      ]
+    },
+    {
+      "id": "11",
+      "gender": "mens",
+      "category": "costumes",
+      "images": [
+        "https://cdn.suitdirect.co.uk/upload/siteimages/large/as23102mj_170_a.jpg",
+        "https://cdn.suitdirect.co.uk/upload/siteimages/large/as23102mj_170_c.jpg",
+        "https://cdn.suitdirect.co.uk/upload/siteimages/large/as23102mj_170_d.jpg"
+      ],
+      "price": "289.99",
+      "quantity": "8",
+      "name": "Slim Fit Business Suit",
+      "description": "Modern slim fit suit ideal for office wear or business meetings.",
+      "rating": "4.6",
+      "reviews": [
+        {
+          "user": "Leo",
+          "comment": "Professional and comfortable.",
+          "rating": "4.7"
+        }
+      ],
+      "materials": {
+        "description": "Made of high-quality polyester-viscose blend for durability.",
+        "image": ""
+      },
+      "sizes": [
+        { "size": "S", "available": true },
+        { "size": "M", "available": true },
+        { "size": "L", "available": true }
+      ],
+      "colors": [
+        { "color": "gray", "available": true },
+        { "color": "blue", "available": true }
+      ]
+    },
+    {
+      "id": "12",
+      "gender": "mens",
+      "category": "costumes",
+      "images": [
+        "https://www.oliverbrownlondon.com/cdn/shop/files/CARLYLESMOKINGJACKET-NAVY57.jpg",
+        "https://www.oliverbrownlondon.com/cdn/shop/files/CARLYLESMOKINGJACKET-NAVY85.jpg",
+        "https://www.oliverbrownlondon.com/cdn/shop/files/CARLYLESMOKINGJACKET-NAVY56.jpg"
+      ],
+      "price": "375.50",
+      "quantity": "5",
+      "name": "Velvet Dinner Jacket",
+      "description": "Luxurious velvet dinner jacket with shawl collar and satin finish.",
+      "rating": "4.9",
+      "reviews": [
+        {
+          "user": "Ben",
+          "comment": "Looks premium and feels amazing!",
+          "rating": "5"
+        }
+      ],
+      "materials": {
+        "description": "Velvet with satin detailing, tailored to perfection.",
+        "image": ""
+      },
+      "sizes": [
+        { "size": "M", "available": true },
+        { "size": "L", "available": true },
+        { "size": "XL", "available": true }
+      ],
+      "colors": [
+        { "color": "burgundy", "available": true },
+        { "color": "black", "available": true }
+      ]
+    },
+
+    {
+      "id": "13",
+      "gender": "mens",
+      "category": "shoes",
+      "images": [
+        "https://i.etsystatic.com/59210764/r/il/8387f7/7030851875/il_1588xN.7030851875_grdy.jpg",
+        "https://i.etsystatic.com/59210764/r/il/17cd77/6982871714/il_1588xN.6982871714_cbx8.jpg",
+        "https://i.etsystatic.com/59210764/r/il/23944a/7030851905/il_1588xN.7030851905_npkr.jpg"
+      ],
+      "price": "199.99",
+      "quantity": "20",
+      "name": "Oxford Leather Shoes",
+      "description": "Classic Oxford dress shoes in premium Italian leather.",
+      "rating": "4.8",
+      "reviews": [
+        {
+          "user": "John",
+          "comment": "Best formal shoes I’ve owned.",
+          "rating": "4.8"
+        }
+      ],
+      "materials": {
+        "description": "Genuine Italian leather with leather lining and rubber sole.",
+        "image": ""
+      },
+      "sizes": [
+        { "size": "40", "available": true },
+        { "size": "41", "available": true },
+        { "size": "42", "available": true }
+      ],
+      "colors": [
+        { "color": "black", "available": true },
+        { "color": "brown", "available": true }
+      ]
+    },
+    {
+      "id": "14",
+      "gender": "mens",
+      "category": "shoes",
+      "images": [
+        "https://i.etsystatic.com/60702252/r/il/57443f/6990379892/il_1588xN.6990379892_2llg.jpg",
+        "https://i.etsystatic.com/60702252/r/il/53b52d/7038357269/il_1588xN.7038357269_1n21.jpg",
+        "https://i.etsystatic.com/60702252/r/il/f5a993/6990379782/il_1588xN.6990379782_6muy.jpg"
+      ],
+      "price": "159.50",
+      "quantity": "12",
+      "name": "Suede Loafers",
+      "description": "Elegant and casual loafers made from soft suede leather.",
+      "rating": "4.5",
+      "reviews": [
+        {
+          "user": "Mike",
+          "comment": "Comfy and classy at the same time.",
+          "rating": "4.6"
+        }
+      ],
+      "materials": {
+        "description": "High-quality suede with soft insole for comfort.",
+        "image": ""
+      },
+      "sizes": [
+        { "size": "41", "available": true },
+        { "size": "42", "available": true },
+        { "size": "43", "available": true }
+      ],
+      "colors": [
+        { "color": "navy", "available": true },
+        { "color": "gray", "available": true }
+      ]
+    },
+    {
+      "id": "15",
+      "gender": "mens",
+      "category": "shoes",
+      "images": [
+        "https://i.etsystatic.com/44151662/r/il/e5f8df/6660480636/il_1588xN.6660480636_99ze.jpg",
+        "https://i.etsystatic.com/44151662/r/il/33e19d/6660334494/il_1588xN.6660334494_o6j4.jpg",
+        "https://i.etsystatic.com/44151662/r/il/653a61/6660334488/il_1588xN.6660334488_qe40.jpg"
+      ],
+      "price": "185.75",
+      "quantity": "10",
+      "name": "Chelsea Boots",
+      "description": "Stylish leather Chelsea boots for everyday wear.",
+      "rating": "4.7",
+      "reviews": [
+        {
+          "user": "Daniel",
+          "comment": "Very durable and easy to wear.",
+          "rating": "4.7"
+        }
+      ],
+      "materials": {
+        "description": "Full-grain leather upper with elastic side panels and rubber sole.",
+        "image": ""
+      },
+      "sizes": [
+        { "size": "42", "available": true },
+        { "size": "43", "available": true },
+        { "size": "44", "available": true }
+      ],
+      "colors": [
+        { "color": "black", "available": true },
+        { "color": "tan", "available": true }
+      ]
+    },
+
+    {
+      "id": "16",
+      "gender": "mens",
+      "category": "coats",
+      "images": [
+        "https://i.etsystatic.com/7125763/r/il/b973c8/6562893582/il_1588xN.6562893582_nf4s.jpg",
+        "https://i.etsystatic.com/7125763/r/il/dfd05e/6611001047/il_1588xN.6611001047_7nmt.jpg",
+        "https://i.etsystatic.com/7125763/r/il/8cf014/6611001045/il_1588xN.6611001045_d0o8.jpg"
+      ],
+      "price": "295.00",
+      "quantity": "14",
+      "name": "Wool Overcoat",
+      "description": "Tailored wool overcoat for formal and semi-formal winter wear.",
+      "rating": "4.9",
+      "reviews": [
+        {
+          "user": "James",
+          "comment": "Keeps me warm and looks sharp.",
+          "rating": "5"
+        }
+      ],
+      "materials": {
+        "description": "Pure wool with satin lining for comfort and warmth.",
+        "image": ""
+      },
+      "sizes": [
+        { "size": "M", "available": true },
+        { "size": "L", "available": true },
+        { "size": "XL", "available": true }
+      ],
+      "colors": [
+        { "color": "gray", "available": true },
+        { "color": "black", "available": true }
+      ]
+    },
+    {
+      "id": "17",
+      "gender": "mens",
+      "category": "coats",
+      "images": [
+        "https://i.etsystatic.com/58033428/r/il/419c73/7033816633/il_1588xN.7033816633_rkek.jpg",
+        "https://i.etsystatic.com/58033428/r/il/366ba2/6985837656/il_1588xN.6985837656_lyax.jpg",
+        "https://i.etsystatic.com/58033428/r/il/ef2ae0/7033818227/il_1588xN.7033818227_j61i.jpg"
+      ],
+      "price": "220.00",
+      "quantity": "10",
+      "name": "Puffer Jacket",
+      "description": "Lightweight yet warm puffer jacket for daily use.",
+      "rating": "4.6",
+      "reviews": [
+        {
+          "user": "Alex",
+          "comment": "Great for everyday wear during cold weather.",
+          "rating": "4.6"
+        }
+      ],
+      "materials": {
+        "description": "Water-resistant nylon shell with insulated filling.",
+        "image": ""
+      },
+      "sizes": [
+        { "size": "S", "available": true },
+        { "size": "M", "available": true },
+        { "size": "L", "available": true }
+      ],
+      "colors": [
+        { "color": "blue", "available": true },
+        { "color": "black", "available": true }
+      ]
+    },
+    {
+      "id": "18",
+      "gender": "mens",
+      "category": "coats",
+      "images": [
+        "https://i.etsystatic.com/33800644/r/il/cd8570/6162578433/il_1588xN.6162578433_lhp5.jpg",
+        "https://i.etsystatic.com/33800644/r/il/c44037/6114457238/il_1588xN.6114457238_mpvn.jpg",
+        "https://i.etsystatic.com/33800644/r/il/f39edc/6114457248/il_1588xN.6114457248_o1gu.jpg"
+      ],
+      "price": "310.75",
+      "quantity": "8",
+      "name": "Trench Coat",
+      "description": "Classic double-breasted trench coat for timeless style.",
+      "rating": "4.7",
+      "reviews": [
+        {
+          "user": "Chris",
+          "comment": "Chic and weatherproof, love it!",
+          "rating": "4.8"
+        }
+      ],
+      "materials": {
+        "description": "Cotton-blend material with waterproof treatment and belt.",
+        "image": "https://i.etsystatic.com/33800644/r/il/f39edc/6114457248/il_1588xN.6114457248_o1gu.jpg"
+      },
+      "sizes": [
+        { "size": "M", "available": true },
+        { "size": "L", "available": true },
+        { "size": "XL", "available": true }
+      ],
+      "colors": [
+        { "color": "beige", "available": true },
+        { "color": "navy", "available": true }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "coats"
+    },
+    {
+      "id": "2",
+      "name": "bags"
+    },
+    {
+      "id": "3",
+      "name": "hats"
+    },
+    {
+      "id": "4",
+      "name": "costumes"
+    },
+    {
+      "id": "5",
+      "name": "shoes"
+    }
+  ],
+  "genders": [
+    {
+      "id": "1",
+      "name": "womens"
+    },
+    {
+      "id": "2",
+      "name": "mens"
+    },
+    {
+      "id": "3",
+      "name": "kids"
+    }
+  ]
+}
